@@ -441,7 +441,7 @@ public sealed class LocalApiTests
 
         var list = await handler.HandleAsync(new JsonObject { ["jsonrpc"] = "2.0", ["id"] = 2, ["method"] = "tools/list" });
         var tools = list!["result"]!["tools"]!.AsArray();
-        Assert.Equal(["search_memory", "get_moment", "recent_activity"], tools.Select(t => t!["name"]!.GetValue<string>()));
+        Assert.Equal(["search_memory", "get_moment", "recent_activity", "lookup_error", "open_promises", "work_context"], tools.Select(t => t!["name"]!.GetValue<string>()));
         Assert.All(tools, t => Assert.True(t!["annotations"]!["readOnlyHint"]!.GetValue<bool>()));
 
         Assert.Null(await handler.HandleAsync(new JsonObject { ["jsonrpc"] = "2.0", ["method"] = "notifications/initialized" }));
