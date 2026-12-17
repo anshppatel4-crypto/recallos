@@ -12,6 +12,7 @@ These are the tests behind the privacy claims on [recallosai.com](https://www.re
 | An excluded app or window never reaches the disk | `CapturePipelineTests.cs` |
 | Private windows, password managers and banking sites are left out by default | `V3FeatureTests.cs`, `SensitiveWindowTests` |
 | Card numbers, keys and tokens are removed from the picture and the search index | `RedactionTests.cs`, `RedactionPipelineTests.cs` |
+| A capture that looks explicit is dropped and leaves nothing on disk | `ImageSafetyTests.cs` |
 | Age and size limits really delete old history | `RetentionTests.cs` |
 | A model that isn't on your PC stays off until you agree to that exact address | `V3FeatureTests.cs`, `ServerModelTests` |
 | The local API needs a token and refuses other websites | `V3FeatureTests.cs`, `LocalApiTests` |
