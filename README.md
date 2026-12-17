@@ -6,7 +6,7 @@
 
 **[Download RecallOS for Windows](https://www.recallosai.com/download)** · Windows 10 and 11 · Free · Local AI included
 
-Tight on space? **[Lite version](https://www.recallosai.com/download/lite)**, about 110 MB, without the built-in AI model. For IT: **[MSI](https://www.recallosai.com/download/msi)** and [Group Policy templates](https://www.recallosai.com/for-teams).
+Tight on space? **[Lite version](https://www.recallosai.com/download/lite)**, about 145 MB, without the built-in AI model. For IT: **[MSI](https://www.recallosai.com/download/msi)** and [Group Policy templates](https://www.recallosai.com/for-teams).
 
 Learn more at **[recallosai.com](https://www.recallosai.com)**.
 
